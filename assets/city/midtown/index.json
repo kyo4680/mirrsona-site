@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "level": "midtown",
+ "format": 1,
+ "builtFrom": "0292457e0784d765e018c1d79d15c0762e43fce6",
+ "builds": [
+  {
+   "id": "head",
+   "src": "0292457e0784d765e018c1d79d15c0762e43fce6",
+   "fmt": "94725380a62009a5",
+   "gen": "2b2d99f7c86bb30b",
+   "far": {
+    "f": "far.ab8600ed423f3f8c.bin",
+    "size": 2570349,
+    "sha256": "ab8600ed423f3f8c2010f0021cba0f7d242e46fe245874b235140a26ea186270"
+   },
+   "packs": {},
+   "tool": "6d4067f56aa8714c",
+   "checked": "check 1096",
+   "ids": [
+    "tf:063ea02"
+   ]
+  },
+  {
+   "id": "tf:d6b270f",
+   "src": "d6b270fe2b8de3dfb9bf3d8cb20c08dba8c8fee1",
+   "fmt": "7cfe79a1e98dd87f",
+   "gen": "270344121335420b",
+   "far": {
+    "f": "far.8227dccae471ead5.bin",
+    "size": 2570349,
+    "sha256": "8227dccae471ead5480b1ca1fef1c76842097993b86ed244f5596b0e27c559e8"
+   },
+   "packs": {},
+   "tool": "cef55fe9a793f787",
+   "checked": "check 1096",
+   "ids": [
+    "tf:e195f9b"
+   ]
+  }
+ ]
+}
